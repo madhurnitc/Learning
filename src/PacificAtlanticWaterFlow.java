@@ -8,7 +8,6 @@ public class PacificAtlanticWaterFlow {
         }
 
         List<List<Integer>> result = new ArrayList<>();
-        int[][] landHeights = grid;
         int rows = grid.length;
         int cols = grid[0].length;
         Queue<int[]> pq = new ArrayDeque<>();

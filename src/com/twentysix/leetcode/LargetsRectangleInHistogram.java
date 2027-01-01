@@ -10,7 +10,7 @@ public class LargetsRectangleInHistogram {
         Deque<Integer> stack = new ArrayDeque<>(); // stores indices, increasing height
         int maxArea = 0;
 
-        for(int i =0; i<n; i++){
+        for(int i =0; i<=n; i++){
 
             int currenHeight = i == n ? 0: heights[i];
             while(!stack.isEmpty() && heights[stack.peek()] >= currenHeight) {
@@ -21,6 +21,11 @@ public class LargetsRectangleInHistogram {
             stack.push(i);
         }
         return maxArea;
+    }
+
+    public static void main(String[] args) {
+        int[] heights = {2,8,5,6,2,3};
+        new LargetsRectangleInHistogram().largestRectangleArea(heights);
     }
 
 }

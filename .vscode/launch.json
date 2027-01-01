@@ -1,0 +1,1176 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ExpiringKVStore",
+            "request": "launch",
+            "mainClass": "ExpiringKVStore",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "CandiesToKKids",
+            "request": "launch",
+            "mainClass": "com.twentysix.leetcode.CandiesToKKids",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "KokoEatingApple",
+            "request": "launch",
+            "mainClass": "com.twentysix.leetcode.KokoEatingApple",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "FileSystem",
+            "request": "launch",
+            "mainClass": "com.twentysix.leetcode.FileSystem",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "StringIterator",
+            "request": "launch",
+            "mainClass": "com.twentysix.leetcode.StringIterator",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "AllOOne",
+            "request": "launch",
+            "mainClass": "AllOOne",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "AnalyzeWebsitePattern",
+            "request": "launch",
+            "mainClass": "AnalyzeWebsitePattern",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "BadgeTimes",
+            "request": "launch",
+            "mainClass": "BadgeTimes",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Codec",
+            "request": "launch",
+            "mainClass": "Codec",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "CoinChange",
+            "request": "launch",
+            "mainClass": "CoinChange",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "CombinationSum",
+            "request": "launch",
+            "mainClass": "CombinationSum",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "ContructBinaryTreeFromString",
+            "request": "launch",
+            "mainClass": "ContructBinaryTreeFromString",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "ExpressionTreeWithEvaluate",
+            "request": "launch",
+            "mainClass": "ExpressionTreeWithEvaluate",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "FirstUniqueUsingDLLAndMap",
+            "request": "launch",
+            "mainClass": "FirstUniqueUsingDLLAndMap",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "GoatLatin",
+            "request": "launch",
+            "mainClass": "GoatLatin",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "InsertInterval",
+            "request": "launch",
+            "mainClass": "InsertInterval",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "KClosetsPointsToOrigin",
+            "request": "launch",
+            "mainClass": "KClosetsPointsToOrigin",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "KillProcess",
+            "request": "launch",
+            "mainClass": "KillProcess",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "KthFactor",
+            "request": "launch",
+            "mainClass": "KthFactor",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "KthSmallestInMatrix",
+            "request": "launch",
+            "mainClass": "KthSmallestInMatrix",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "LRUCache",
+            "request": "launch",
+            "mainClass": "LRUCache",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "LargestRectangleHistogram",
+            "request": "launch",
+            "mainClass": "LargestRectangleHistogram",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "LongestOverlappingSubArray",
+            "request": "launch",
+            "mainClass": "LongestOverlappingSubArray",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "LongestUnivaluePath",
+            "request": "launch",
+            "mainClass": "LongestUnivaluePath",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "MaximumSubarrayWithDistinctinKWindow",
+            "request": "launch",
+            "mainClass": "MaximumSubarrayWithDistinctinKWindow",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Maze",
+            "request": "launch",
+            "mainClass": "Maze",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "MinDiffBST",
+            "request": "launch",
+            "mainClass": "MinDiffBST",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "MountainArrayProblem",
+            "request": "launch",
+            "mainClass": "MountainArrayProblem",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "MovingAverage",
+            "request": "launch",
+            "mainClass": "MovingAverage",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "MyClass",
+            "request": "launch",
+            "mainClass": "MyClass",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "MyHashMap",
+            "request": "launch",
+            "mainClass": "MyHashMap",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "NumberOfElementsSmallerThanItSelf",
+            "request": "launch",
+            "mainClass": "NumberOfElementsSmallerThanItSelf",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Probem1941",
+            "request": "launch",
+            "mainClass": "Probem1941",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem118",
+            "request": "launch",
+            "mainClass": "Problem118",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem125",
+            "request": "launch",
+            "mainClass": "Problem125",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem1353",
+            "request": "launch",
+            "mainClass": "Problem1353",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem1366",
+            "request": "launch",
+            "mainClass": "Problem1366",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem1386CinemaSeatAllocation",
+            "request": "launch",
+            "mainClass": "Problem1386CinemaSeatAllocation",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem14",
+            "request": "launch",
+            "mainClass": "Problem14",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem1427",
+            "request": "launch",
+            "mainClass": "Problem1427",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem1465",
+            "request": "launch",
+            "mainClass": "Problem1465",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem1481",
+            "request": "launch",
+            "mainClass": "Problem1481",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem1496",
+            "request": "launch",
+            "mainClass": "Problem1496",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem28",
+            "request": "launch",
+            "mainClass": "Problem28",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem360SortedTransformedArray",
+            "request": "launch",
+            "mainClass": "Problem360SortedTransformedArray",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem435",
+            "request": "launch",
+            "mainClass": "Problem435",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem452",
+            "request": "launch",
+            "mainClass": "Problem452",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem57",
+            "request": "launch",
+            "mainClass": "Problem57",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem606",
+            "request": "launch",
+            "mainClass": "Problem606",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem635",
+            "request": "launch",
+            "mainClass": "Problem635",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem706",
+            "request": "launch",
+            "mainClass": "Problem706",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem783",
+            "request": "launch",
+            "mainClass": "Problem783",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem8",
+            "request": "launch",
+            "mainClass": "Problem8",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem863",
+            "request": "launch",
+            "mainClass": "Problem863",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem94",
+            "request": "launch",
+            "mainClass": "Problem94",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "RandomizedCollection",
+            "request": "launch",
+            "mainClass": "RandomizedCollection",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "RangeSumBST",
+            "request": "launch",
+            "mainClass": "RangeSumBST",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "RepeatedSubString",
+            "request": "launch",
+            "mainClass": "RepeatedSubString",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "RingsAndRods",
+            "request": "launch",
+            "mainClass": "RingsAndRods",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "SearchSuggestionSystemUsingBinarySearch",
+            "request": "launch",
+            "mainClass": "SearchSuggestionSystemUsingBinarySearch",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "SerializeDesrializeBST",
+            "request": "launch",
+            "mainClass": "SerializeDesrializeBST",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "ShortestDistance",
+            "request": "launch",
+            "mainClass": "ShortestDistance",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "ShortestWordDistance2",
+            "request": "launch",
+            "mainClass": "ShortestWordDistance2",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "SmallestStringStartingFromLeaves",
+            "request": "launch",
+            "mainClass": "SmallestStringStartingFromLeaves",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "SpiralMatrix",
+            "request": "launch",
+            "mainClass": "SpiralMatrix",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "StockSpanner",
+            "request": "launch",
+            "mainClass": "StockSpanner",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Tes",
+            "request": "launch",
+            "mainClass": "Tes",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "ThroneInheritance",
+            "request": "launch",
+            "mainClass": "ThroneInheritance",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "TimeMap",
+            "request": "launch",
+            "mainClass": "TimeMap",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "TopVotedCandidate",
+            "request": "launch",
+            "mainClass": "TopVotedCandidate",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Twitter",
+            "request": "launch",
+            "mainClass": "Twitter",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "UnHappyFriends",
+            "request": "launch",
+            "mainClass": "UnHappyFriends",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "UniquePaths",
+            "request": "launch",
+            "mainClass": "UniquePaths",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "ValidTree",
+            "request": "launch",
+            "mainClass": "ValidTree",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "WordLadder",
+            "request": "launch",
+            "mainClass": "WordLadder",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "WordSearch2",
+            "request": "launch",
+            "mainClass": "WordSearch2",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "ZeroOneMatrix",
+            "request": "launch",
+            "mainClass": "ZeroOneMatrix",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "BinaryNumber",
+            "request": "launch",
+            "mainClass": "com.random.BinaryNumber",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "KthSmallestinMatrix",
+            "request": "launch",
+            "mainClass": "com.twentysix.leetcode.KthSmallestinMatrix",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "LRUCache(1)",
+            "request": "launch",
+            "mainClass": "com.twentysix.leetcode.LRUCache",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "LargetsRectangleInHistogram",
+            "request": "launch",
+            "mainClass": "com.twentysix.leetcode.LargetsRectangleInHistogram",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "LongestSubstringwithAtmostKDistinct",
+            "request": "launch",
+            "mainClass": "com.twentysix.leetcode.LongestSubstringwithAtmostKDistinct",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "SubStringWithAtleastOneCharacterKTimes",
+            "request": "launch",
+            "mainClass": "com.twentysix.leetcode.SubStringWithAtleastOneCharacterKTimes",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "CountingValleys",
+            "request": "launch",
+            "mainClass": "org.learn.hackerrank.CountingValleys",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "MaximumProductSubarray",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.MaximumProductSubarray",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "AnalyzeSiteVisitPattern",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.amazon.AnalyzeSiteVisitPattern",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "CourseSchedule2",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.amazon.CourseSchedule2",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "DailyTemperatures",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.amazon.DailyTemperatures",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "FloodFill",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.amazon.FloodFill",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "FreqStack",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.amazon.FreqStack",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "MaximumAverageSubtree",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.amazon.MaximumAverageSubtree",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "MostCommonWord",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.amazon.MostCommonWord",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "NumberOfConnectedComponentsInUndirectedGraph",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.amazon.NumberOfConnectedComponentsInUndirectedGraph",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Problem1135",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.amazon.Problem1135",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "RottingOranges",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.amazon.RottingOranges",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "SerializeAndDeserializeBnaryTree",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.amazon.SerializeAndDeserializeBnaryTree",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "ShortestPathInBinaryMatrix",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.amazon.ShortestPathInBinaryMatrix",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Subsets",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.amazon.Subsets",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Test",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.amazon.Test",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "FindFirstAndLastIndexInSortedArray",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.binarysearch.FindFirstAndLastIndexInSortedArray",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "SearchInRoatateSortedArray",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.binarysearch.SearchInRoatateSortedArray",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "ValidBst",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.bst.ValidBst",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Codec(1)",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.Codec",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "CombinationSum(1)",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.CombinationSum",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "CompressString",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.CompressString",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "CountNumberOfBitsInAInteger",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.CountNumberOfBitsInAInteger",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "CountingBits",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.CountingBits",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "CourseSchedule",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.CourseSchedule",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "DIStringMatch",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.DIStringMatch",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "DecodeString",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.DecodeString",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "HammingDistance",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.HammingDistance",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "HouseRobber",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.HouseRobber",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "JewelsAndStones",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.JewelsAndStones",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "LRUCache(2)",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.LRUCache",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "LongestSubStringWithAtmostTwoDistinctChar",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.LongestSubStringWithAtmostTwoDistinctChar",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "LongestSubstring",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.LongestSubstring",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "MarketAxcess",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.MarketAxcess",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "MergeTwoSortedArrays",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.MergeTwoSortedArrays",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "MergedIntervalWithArrayInputs",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.MergedIntervalWithArrayInputs",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "MinWindowSubString",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.MinWindowSubString",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "PallindromeLinkedList",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.PallindromeLinkedList",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "PrimeNumbers",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.PrimeNumbers",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "ProductWithOutItself",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.ProductWithOutItself",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "RandomizedSet",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.RandomizedSet",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "RangeSum",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.RangeSum",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "ReconstructQueueByHeight",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.ReconstructQueueByHeight",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "RobotReturnToOrigin",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.RobotReturnToOrigin",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "SelfDivdingNumbers",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.SelfDivdingNumbers",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "SlidingWindow",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.SlidingWindow",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Sol",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.Sol",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Sol1",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.Sol1",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Solution17",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.Solution17",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "SortArrayByParity",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.SortArrayByParity",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "SquareRoot",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.SquareRoot",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "SubSetsInDistinctNumbers",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.SubSetsInDistinctNumbers",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "TestIndices",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.TestIndices",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "ToLowerCase",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.ToLowerCase",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "TopKthNumbers",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.TopKthNumbers",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "UniqueEmailAddress",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.UniqueEmailAddress",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "UniqueMorseRepresentations",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.UniqueMorseRepresentations",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "UniquePaths(1)",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.UniquePaths",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "ValidPalindrome",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.ValidPalindrome",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "ValidParenThesis",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.ValidParenThesis",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "WordDistanceEasy",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.easy.WordDistanceEasy",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "KthSmallestInSortedMatrix",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.heap.KthSmallestInSortedMatrix",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "MaximumSlidingWindow",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.heap.MaximumSlidingWindow",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "MedianFinder",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.heap.MedianFinder",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "TopKElementsInArray",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.heap.TopKElementsInArray",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "RotateLinkedList",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.linkedlist.RotateLinkedList",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "SwapNodesInPair",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.linkedlist.SwapNodesInPair",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "BInaryTreeLongestConsecutive2",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.medium.BInaryTreeLongestConsecutive2",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "BinaryTreeLongestConsecutiveSequence",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.medium.BinaryTreeLongestConsecutiveSequence",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "LRUCache(3)",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.medium.LRUCache",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "LongestConsecutiveSequence",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.medium.LongestConsecutiveSequence",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "MinimumWindow",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.medium.MinimumWindow",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "ThreeSum",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.medium.ThreeSum",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "WordBreak",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.medium.WordBreak",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "WordSearch",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.medium.WordSearch",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "WorkBreak2",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.medium.WorkBreak2",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "LongestPalindromicSubstring",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.string.LongestPalindromicSubstring",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "KthLargest",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.twenty.easy.KthLargest",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "QueueReconstructionByHeight",
+            "request": "launch",
+            "mainClass": "org.learn.leetcode.twenty.medium.QueueReconstructionByHeight",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "EnumExmaple",
+            "request": "launch",
+            "mainClass": "org.learn.org.learn.random.EnumExmaple",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "QueueUsingArray",
+            "request": "launch",
+            "mainClass": "org.learn.org.learn.random.QueueUsingArray",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "Test(1)",
+            "request": "launch",
+            "mainClass": "org.learn.org.learn.random.Test",
+            "projectName": "Learning_e4843eff"
+        },
+        {
+            "type": "java",
+            "name": "TestHashSet",
+            "request": "launch",
+            "mainClass": "org.learn.org.learn.random.TestHashSet",
+            "projectName": "Learning_e4843eff"
+        }
+    ]
+}
